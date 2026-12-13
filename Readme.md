@@ -1,0 +1,1 @@
+This is my 7th task. CSS Responsive Issues: Media Queies, Variables
